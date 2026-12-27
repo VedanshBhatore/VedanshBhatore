@@ -1,55 +1,17 @@
-# Hi, I'm Vedansh 👋
+# Hi, I'm Vedansh
 
-I'm a **Computer Science student** focused on **competitive programming, DSA, and full-stack web development.**
+I'm a final-year CSE (Data Science & Analytics) student at IIIT Nagpur, looking for a product management internship.
 
----
+**Product case studies**
 
-## 🚀 Interests
+- [Brave](https://brave-case-study.vercel.app/): fixing sites that break in my favourite browser, without turning protection off ([prototype](https://brave-case-study.vercel.app/prototype/))
+- [LeetCode](https://leetcode-case-study.vercel.app/): why beginners might stop using it, solved like a coding problem ([prototype](https://leetcode-case-study.vercel.app/prototype/))
+- [Instagram Close Friends](https://close-friends-case-study.vercel.app/): how I'd measure if it's working ([dashboard](https://close-friends-case-study.vercel.app/prototype/))
 
-* 🧠 Competitive Programming
-* 📊 Data Structures & Algorithms
-* 🧩 Problem Solving
+**Things I've built**
 
----
+- [Hire Mate](https://hire-mate-ai-resume-analyzer-rosy.vercel.app/): scores your resume and shows what's missing for a job ([code](https://github.com/VedanshBhatore/Hire-Mate-AI-Resume-Analyzer))
+- [Review Radar](https://review-radar-rosy.vercel.app/): turns Play Store reviews into themes, scores them, and drafts a PRD ([code](https://github.com/VedanshBhatore/Review-Radar))
+- [Funnel Analysis](https://github.com/VedanshBhatore/funnel-analysis): where shoppers drop off on Google's merchandise store, using SQL and Python
 
-## 🛠️ Tech Stack
-
-### 💻 Languages
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
-
-### 🌐 MERN Stack
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="45" height="45"/> &nbsp;
-<img src="https://api.iconify.design/simple-icons:express.svg?color=%23ffffff" alt="Express" width="45" height="45"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="45" height="45"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="45" height="45"/>
-
-### 🗄️ Databases
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="45" height="45"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/>
-
-### 🚀 Deployment
-<img src="https://api.iconify.design/logos:vercel-icon.svg" alt="Vercel" width="45" height="45"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" width="45" height="45"/>
-
-### 🧰 Tools
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="45" height="45"/> &nbsp;
-<img src="https://api.iconify.design/logos:github-icon.svg" alt="GitHub" width="45" height="45"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45"/>
-
----
-
-## 🏁 Competitive Programming Profiles
-
-<a href="https://leetcode.com/u/vedanshbhatore/" target="_blank"><img src="https://api.iconify.design/simple-icons:leetcode.svg?color=%23FFA116" alt="LeetCode" width="45" height="45"/></a> &nbsp;
-<a href="https://www.linkedin.com/in/vedansh-bhatore/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="45" height="45"/></a>
-
----
-
-## 📋 Currently
-
-* Practicing **DSA & Competitive Programming** daily
-* Building **MERN stack projects**
-* Learning **deployment & system design basics**
-
----
+[Portfolio](https://vedanshbhatore.in) · [LinkedIn](https://www.linkedin.com/in/vedansh-bhatore/) · [vedanshbhatore9754@gmail.com](mailto:vedanshbhatore9754@gmail.com)
